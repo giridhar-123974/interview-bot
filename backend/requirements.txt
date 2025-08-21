@@ -1,0 +1,10 @@
+fastapi==0.112.0
+uvicorn[standard]==0.30.5
+python-dotenv==1.0.1
+google-generativeai==0.7.2
+sqlalchemy==1.4.53
+alembic==1.13.1
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.9 
+email-validator==2.1.1

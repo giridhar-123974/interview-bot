@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AI Interview Prep Assistant Design System - Dark Theme */
+
+@layer base {
+  :root {
+    /* Dark theme base colors */
+    --background: 214 27% 8%;
+    --foreground: 210 20% 92%;
+    
+    /* App specific colors */
+    --app-background: 214 31% 5%;
+    --app-surface: 214 27% 8%;
+    --app-surface-elevated: 214 25% 12%;
+    
+    /* Tech blue accent */
+    --tech-primary: 204 100% 58%;
+    --tech-primary-hover: 204 100% 68%;
+    --tech-primary-foreground: 214 31% 5%;
+    
+    /* Semantic colors */
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+    --error: 0 84% 60%;
+    
+    /* Chat specific */
+    --chat-bubble-user: 204 100% 58%;
+    --chat-bubble-ai: 214 25% 12%;
+    --chat-input: 214 25% 12%;
+    
+    /* Sidebar */
+    --sidebar-background: 214 31% 5%;
+    --sidebar-surface: 214 27% 8%;
+    --sidebar-active: 214 25% 12%;
+    --sidebar-hover: 214 23% 10%;
+    
+    /* Standard shadcn colors adjusted for dark theme */
+    --card: 214 27% 8%;
+    --card-foreground: 210 20% 92%;
+    
+    --popover: 214 25% 12%;
+    --popover-foreground: 210 20% 92%;
+    
+    --primary: 204 100% 58%;
+    --primary-foreground: 214 31% 5%;
+    
+    --secondary: 214 25% 12%;
+    --secondary-foreground: 210 20% 92%;
+    
+    --muted: 214 23% 10%;
+    --muted-foreground: 210 15% 65%;
+    
+    --accent: 214 25% 12%;
+    --accent-foreground: 210 20% 92%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 20% 92%;
+    
+    --border: 214 23% 15%;
+    --input: 214 25% 12%;
+    --ring: 204 100% 58%;
+    
+    --radius: 0.75rem;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(204 100% 58%), hsl(204 100% 68%));
+    --gradient-surface: linear-gradient(135deg, hsl(214 27% 8%), hsl(214 25% 12%));
+    --gradient-hero: linear-gradient(135deg, hsl(214 31% 5%), hsl(214 27% 8%));
+    
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(214 31% 5% / 0.8);
+    --shadow-glow: 0 0 40px hsl(204 100% 58% / 0.15);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    @apply antialiased;
+  }
+
+  body {
+    @apply bg-[hsl(var(--app-background))] text-foreground antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--app-background));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground));
+  }
+}
